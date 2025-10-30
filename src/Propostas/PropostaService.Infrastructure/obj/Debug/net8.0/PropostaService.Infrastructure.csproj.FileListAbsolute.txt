@@ -1,0 +1,15 @@
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\bin\Debug\net8.0\PropostaService.Infrastructure.deps.json
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\bin\Debug\net8.0\PropostaService.Infrastructure.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\bin\Debug\net8.0\PropostaService.Infrastructure.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\bin\Debug\net8.0\PropostaService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\bin\Debug\net8.0\PropostaService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.AssemblyInfo.cs
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\Proposta.17E83936.Up2Date
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\refint\PropostaService.Infrastructure.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\PropostaService.Infrastructure.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Infrastructure\obj\Debug\net8.0\ref\PropostaService.Infrastructure.dll

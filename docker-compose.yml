@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports: ["5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/sql:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  proposta:
+    build:
+      context: C:/Users/Daniel/Downloads/insurance-hex/
+      dockerfile: src/Propostas/PropostaService.Api/Dockerfile
+    environment:
+      PROPOSTA_DB: Host=postgres;Database=propostas;Username=postgres;Password=postgres
+      ASPNETCORE_ENVIRONMENT: Development
+    depends_on: [postgres]
+    ports: ["5001:8080"]
+
+  contratacao:
+    build:
+      context: C:/Users/Daniel/Downloads/insurance-hex/
+      dockerfile: src/Contratacoes/ContratacaoService.Api/Dockerfile
+    environment:
+      CONTRATACAO_DB: Host=postgres;Database=contratacoes;Username=postgres;Password=postgres
+      PROPOSTA_BASE_URL: http://proposta:8080
+      ASPNETCORE_ENVIRONMENT: Development
+    depends_on: [postgres, proposta]
+    ports: ["5002:8080"]
+
+volumes:
+  pgdata:

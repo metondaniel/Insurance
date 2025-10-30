@@ -1,0 +1,11 @@
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\bin\Debug\net8.0\ContratacaoService.Domain.deps.json
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\bin\Debug\net8.0\ContratacaoService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\bin\Debug\net8.0\ContratacaoService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.AssemblyInfoInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.AssemblyInfo.cs
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\refint\ContratacaoService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ContratacaoService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Domain\obj\Debug\net8.0\ref\ContratacaoService.Domain.dll

@@ -1,0 +1,11 @@
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\bin\Debug\net8.0\PropostaService.Domain.deps.json
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\bin\Debug\net8.0\PropostaService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\bin\Debug\net8.0\PropostaService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.AssemblyInfoInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.AssemblyInfo.cs
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\refint\PropostaService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\PropostaService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Propostas\PropostaService.Domain\obj\Debug\net8.0\ref\PropostaService.Domain.dll

@@ -1,0 +1,11 @@
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\bin\Debug\net8.0\Shared.Abstractions.deps.json
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\bin\Debug\net8.0\Shared.Abstractions.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\bin\Debug\net8.0\Shared.Abstractions.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.AssemblyInfoInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.AssemblyInfo.cs
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\refint\Shared.Abstractions.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\Shared.Abstractions.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\BuildingBlocks\Shared.Abstractions\obj\Debug\net8.0\ref\Shared.Abstractions.dll

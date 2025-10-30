@@ -1,0 +1,17 @@
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\ContratacaoService.Application.deps.json
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\ContratacaoService.Application.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\ContratacaoService.Application.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\ContratacaoService.Domain.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\Shared.Abstractions.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\Shared.Abstractions.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\bin\Debug\net8.0\ContratacaoService.Domain.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.csproj.AssemblyReference.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.AssemblyInfoInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.AssemblyInfo.cs
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\Contrata.A758128A.Up2Date
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\refint\ContratacaoService.Application.dll
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ContratacaoService.Application.pdb
+C:\Users\Daniel\Downloads\insurance-hex\src\Contratacoes\ContratacaoService.Application\obj\Debug\net8.0\ref\ContratacaoService.Application.dll
